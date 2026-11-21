@@ -13,12 +13,13 @@ If nothing was shared during the week, we pick something on the spot when we mee
 
 ## This week
 
-**[KEP-5866: Server-side Sharded List and Watch](keps/2026-11-15-kep-5866-sharded-list-watch.md)**, discussion on Sunday 15 Nov at 20:00 (Tunisia time).
+**[Cloudflare outage on February 20, 2026 (BYOIP prefixes withdrawn)](postmortems/2026-11-22-cloudflare-byoip-outage-feb-2026.md)**, discussion on Sunday 22 Nov at 20:00 (Tunisia time).
 
 ## Archive
 
 | Date | Type | Reading |
 |------|------|---------|
+| 2026-11-22 | Postmortem | [Cloudflare outage on February 20, 2026 (BYOIP prefixes withdrawn)](postmortems/2026-11-22-cloudflare-byoip-outage-feb-2026.md) |
 | 2026-11-15 | KEP | [KEP-5866: Server-side Sharded List and Watch](keps/2026-11-15-kep-5866-sharded-list-watch.md) |
 | 2026-11-08 | Paper | [In Search of an Understandable Consensus Algorithm (Raft)](papers/2026-11-08-raft.md) |
 | 2026-11-01 | KEP | [KEP-4006: Transition from SPDY to WebSockets](keps/2026-11-01-kep-4006-spdy-to-websockets.md) |
